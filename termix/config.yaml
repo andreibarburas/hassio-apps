@@ -1,6 +1,6 @@
 ---
 name: Termix
-version: '26.11.1'
+version: '26.11.3'
 slug: termix
 description: A self-hosted web-based server management platform with SSH terminal, tunneling, and file editing.
 url: 'https://github.com/LukeGus/Termix'
