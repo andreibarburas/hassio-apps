@@ -6,6 +6,9 @@ For the Subwave changelog, go to: https://github.com/perminder-klair/subwave/rel
 
 ## Subwave Home Assistant app changelog
 
+### [1.35.0] - 2026-12-08
+- Bumped to Subwave v1.35.0
+
 ### [1.34.0] - 2026-11-23
 - Bumped to Subwave v1.34.0
 
