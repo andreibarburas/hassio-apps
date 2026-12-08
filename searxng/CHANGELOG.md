@@ -6,6 +6,9 @@ For the SearXNG changelog, go to: https://github.com/searxng/searxng/commits/mas
 
 ## SearXNG Home Assistant app changelog
 
+## 2026.12.08
+- Bumped SearXNG to 2026.12.6
+
 ## 2026.11.29
 - Bumped SearXNG to 2026.11.29
 
