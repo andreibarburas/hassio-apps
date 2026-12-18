@@ -6,6 +6,9 @@ For the Termix changelog, go to: https://github.com/Termix-SSH/Termix/releases
 
 ## Termix Home Assistant app changelog
 
+### [26.12.1] - 2026-12-18
+- Bumped to Termix 26.12.1
+
 ### [26.12.0] - 2026-12-08
 - Bumped to Termix 26.12.0
 
