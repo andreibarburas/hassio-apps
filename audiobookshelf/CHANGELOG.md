@@ -6,6 +6,9 @@ For the Audiobookshelf changelog, go to: https://github.com/advplyr/audiobookshe
 
 ## Audiobookshelf Home Assistant app changelog
 
+### [2.39.0] - 2026-12-18
+- Bumped to 2.39.0
+
 ### [2.38.0] - 2026-11-23
 - Bumped to 2.38.0
 
