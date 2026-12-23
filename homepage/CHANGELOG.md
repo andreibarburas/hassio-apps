@@ -6,6 +6,9 @@ For the Homepage changelog, go to: https://github.com/gethomepage/homepage/relea
 
 ## Homepage Home Assistant app changelog
 
+### [2.11.0] - 2026-12-23
+- Bumped to Homepage 2.11.0
+
 ### [2.10.0] - 2026-12-18
 - Bumped to Homepage 2.10.0
 
